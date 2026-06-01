@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Resource Hub</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            margin: 0;
+            padding: 40px;
+            text-align: center;
+        }
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+        .subtitle {
+            color: #94a3b8;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+        /* Grid container for the interactive shapes */
+        .hub-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        /* Interactive Tool Box Shape */
+        .tool-box {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border: 2px solid #334155;
+            border-radius: 16px; /* Cube/Box layout */
+            width: 220px;
+            padding: 30px 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        /* Interactive Roadmap/Interview Circle Shapes */
+        .circle-box {
+            border-radius: 50% !important; /* Forces a perfect circle shape */
+            width: 200px !important;
+            height: 200px !important;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%) !important;
+            border: 2px solid #60a5fa !important;
+        }
+        .interview-box {
+            border-radius: 50% !important;
+            width: 200px !important;
+            height: 200px !important;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ec4899 0%, #be185d 100%) !important;
+            border: 2px solid #f472b6 !important;
+        }
+        /* Hover Effects */
+        .tool-box:hover {
+            transform: translateY(-8px);
+            border-color: #38bdf8;
+            box-shadow: 0 10px 20px -5px rgba(56, 189, 248, 0.3);
+        }
+        .circle-box:hover {
+            box-shadow: 0 10px 20px -5px rgba(96, 165, 250, 0.5);
+            border-color: #93c5fd !important;
+        }
+        .interview-box:hover {
+            box-shadow: 0 10px 20px -5px rgba(244, 114, 182, 0.5);
+            border-color: #fbcfe8 !important;
+        }
+        .tool-box h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.4rem;
+        }
+        .tool-box p {
+            font-size: 0.85rem;
+            color: #94a3b8;
+            margin: 0;
+        }
+        /* Target link styling */
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        .version-tag {
+            margin-top: 50px;
+            display: inline-block;
+            background-color: #334155;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            color: #cbd5e1;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🚀 DevOps Learning Resource Portal</h1>
+    <p class="subtitle">Select a tool cube or resource circle to access top documentation, roadmaps, and interview prep.</p>
+
+    <div class="hub-grid">
+        
+        <a href="https://roadmap.sh/devops" target="_blank">
+            <div class="tool-box circle-box">
+                <h3>🗺️ Roadmap</h3>
+                <p>Complete DevOps Guide</p>
+            </div>
+        </a>
+
+        <a href="https://aws.amazon.com/free/" target="_blank">
+            <div class="tool-box">
+                <h3>☁️ AWS</h3>
+                <p>Cloud Computing & Core Services Tutorials</p>
+            </div>
+        </a>
+
+        <a href="https://docs.docker.com/get-started/" target="_blank">
+            <div class="tool-box">
+                <h3>🐋 Docker</h3>
+                <p>Containerization & Image Management</p>
+            </div>
+        </a>
+
+        <a href="https://www.linuxjourney.com/" target="_blank">
+            <div class="tool-box">
+                <h3>🐧 Linux</h3>
+                <p>CLI Core Skills & Administration</p>
+            </div>
+        </a>
+
+        <a href="https://github.com/bregman-arie/devops-exercises" target="_blank">
+            <div class="tool-box interview-box">
+                <h3>❓ Interview Q&A</h3>
+                <p>Top Interview Exercises</p>
+            </div>
+        </a>
+
+    </div>
+
+    <br>
+    <span class="version-tag">Deployment Version: v1.1.0 (Client Requirement Build)</span>
+
+</body>
+</html>
